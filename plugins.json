@@ -1,0 +1,23 @@
+[
+    {
+        "iconUrl":  "https://raw.githubusercontent.com/bharat5994/telegram-stremio-cs/main/icon.png",
+        "fileHash":  "sha256-349b6fdc9e0b1ac6fe2e2c389f7753e61b30319b14947ea59153db3665158225",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://raw.githubusercontent.com/bharat5994/telegram-stremio-cs/main",
+        "fileSize":  50684,
+        "status":  1,
+        "language":  "en",
+        "authors":  [
+                        "weebzone"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  1,
+        "internalName":  "TelegramStremio",
+        "description":  "Telegram-Stremio as a native CloudStream / Nuvio extension",
+        "url":  "https://raw.githubusercontent.com/bharat5994/telegram-stremio-cs/main/TelegramStremio.cs3",
+        "name":  "TelegramStremio"
+    }
+]
