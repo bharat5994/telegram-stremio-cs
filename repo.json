@@ -1,0 +1,9 @@
+{
+    "name":  "Telegram-Stremio",
+    "description":  "Telegram-Stremio as a native CloudStream / Nuvio extension",
+    "iconUrl":  "https://raw.githubusercontent.com/bharat5994/telegram-stremio-cs/main/icon.png",
+    "manifestVersion":  1,
+    "pluginLists":  [
+                        "https://raw.githubusercontent.com/bharat5994/telegram-stremio-cs/main/plugins.json"
+                    ]
+}
